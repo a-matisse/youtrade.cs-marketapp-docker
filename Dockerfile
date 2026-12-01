@@ -1,8 +1,12 @@
 FROM justarchi/archisteamfarm:main
 
-ARG APP_VERSION=4.5.1
+ARG APP_VERSION=4.6.0
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
+# This mirror serves both the Ubuntu archive and the security pocket over HTTPS.
+RUN sed -i -E 's#https?://(archive|security)\.ubuntu\.com/ubuntu/#https://azure.archive.ubuntu.com/ubuntu/#g' \
+        /etc/apt/sources.list.d/ubuntu.sources \
+    && apt-get update --error-on=any \
+    && apt-get install -y --no-install-recommends \
     libgbm1 libasound2t64 libatk-bridge2.0-0t64 libcups2t64 \
     libdrm2 libexpat1 libgcc-s1 libglib2.0-0t64 \
     libgtk-3-0t64 libnspr4 libnss3 libpango-1.0-0 \
