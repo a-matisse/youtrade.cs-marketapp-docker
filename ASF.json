@@ -1,5 +1,5 @@
 {
-  "SteamProtocols": 7,
+  "SteamProtocols": 4,
   "ConnectionTimeout": 180,
   "ConfirmationsLimiterDelay": 20,
   "LoginLimiterDelay": 15,
