@@ -1,7 +1,7 @@
 # build.ps1
 param(
     [string]$Version = "4.6.0",
-    [string]$Revision = "1",
+    [string]$Revision = "2",
     [string]$Username = "youtradecs"
 )
 
