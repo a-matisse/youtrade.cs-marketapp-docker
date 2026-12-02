@@ -1,4 +1,4 @@
-FROM justarchi/archisteamfarm:main
+FROM justarchi/archisteamfarm:latest
 
 ARG APP_VERSION=4.6.0
 
